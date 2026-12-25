@@ -1,0 +1,10 @@
+BLUE MESA FREIGHT GROUP
+Load # BM7731
+Shipper:                                   Consignee:
+Sunfield Produce                           Coastline Market Hub
+900 E Buckeye Rd                           4455 E Washington Blvd
+Phoenix, AZ 85034                          Los Angeles, CA 90023
+12/29/2026 06:00 - 10:00                   12/30/2026 05:00 - 09:00
+
+Equipment: Reefer
+Total: $1,650.00

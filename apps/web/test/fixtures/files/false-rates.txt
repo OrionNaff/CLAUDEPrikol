@@ -1,0 +1,18 @@
+Load # 559201
+Pick Up
+Lakeshore Beverage
+6100 S Pulaski Rd
+Chicago, IL 60629
+12/26/2026 10:00-12:00
+Drop
+Riverbend Foods
+1200 N Broadway
+Minneapolis, MN 55411
+12/27/2026 08:00
+Charges
+Line Haul: $1,800.00
+Fuel Surcharge: $300.00
+Detention: $50.00 per hour after 2 hours
+Lumper: $200.00
+TONU: $250.00
+Total: $2,100.00

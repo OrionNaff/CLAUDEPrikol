@@ -1,0 +1,27 @@
+NORTHWIND HAUL BROKERAGE LLC
+MC# 778812   DOT# 3301122
+Phone (555) 201-4400   dispatch@northwind-haul.example
+
+RATE CONFIRMATION
+Load # NW-48213
+Date: 12/20/2026
+
+Pickup
+Pinecrest Foods Distribution
+4120 Industrial Blvd
+Dallas, TX 75207
+Date: 12/22/2026  Time: 08:00 - 14:00
+PU# 55102
+
+Delivery
+Magnolia Grocers DC
+2250 Fulton Industrial Blvd SW
+Atlanta, GA 30336
+Date: 12/23/2026  Appt: 10:00
+DEL# 99821
+
+Equipment: 53' Dry Van
+Weight: 42,000 lbs
+Commodity: Canned vegetables
+Miles: 781
+Total Carrier Pay: $2,350.00
