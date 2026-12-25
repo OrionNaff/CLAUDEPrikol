@@ -1,0 +1,16 @@
+{
+  "name": "hos-eta",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "npm -w @hos/engine run test && npm -w @hos/web run test",
+    "dev": "npm -w @hos/web run dev",
+    "dev:lan": "npm -w @hos/web run dev -- --host 0.0.0.0 --port 5175 --strictPort",
+    "build": "npm -w @hos/web run build && node -e \"const fs=require('fs');fs.rmSync('dist',{recursive:true,force:true});fs.cpSync('apps/web/dist','dist',{recursive:true})\"",
+    "serve": "npm run build && npm -w @hos/web run preview -- --port 5173 --strictPort",
+    "serve:lan": "npm run build && npm -w @hos/web run preview -- --host 0.0.0.0 --port 5173 --strictPort"
+  }
+}
